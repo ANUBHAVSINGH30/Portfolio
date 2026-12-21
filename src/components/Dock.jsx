@@ -15,7 +15,7 @@ function Dock() {
     { icon: FaLinkedin, label: "LinkedIn", href: "https://www.linkedin.com/in/singh--anubhav-/" },
     { icon: FaXTwitter, label: "X", href: "https://x.com/anubhavSingh_30" },
     { icon: FaYoutube, label: "YouTube", href: "https://youtube.com" },
-    { icon: FaFileAlt, label: "Resume", href: "/AnubhavSingh_Resume.pdf", newTab: true },
+    { icon: FaFileAlt, label: "Resume", href: "/Anubhav_Singh_Resume_7795_underlined.pdf", newTab: true },
   ];
 
   const getScale = (index) => {
